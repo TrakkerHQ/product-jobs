@@ -1,49 +1,5 @@
 [
   {
-    "id": 18509928,
-    "company_display": "TikTok",
-    "title": "Product Operations Intern (TikTok Shop Apps and API) - 2027 Summer",
-    "location": "Seattle, Washington",
-    "url": "https://lifeattiktok.com/search/7669705525866383621",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-10-28T04:03:59.165483+00:00"
-  },
-  {
-    "id": 18513758,
-    "company_display": "Skyworks Solutions",
-    "title": "Product Management Intern",
-    "location": "Greensboro, NC",
-    "url": "https://careers.skyworksinc.com/job/Greensboro-Product-Management-Intern-NC-27409/1444620700/",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-10-28T17:14:48.672118+00:00"
-  },
-  {
-    "id": 18514064,
-    "company_display": "Meta",
-    "title": "Technical Program Manager Intern, Global Supply Management \u2014 Reality Labs (2027)",
-    "location": "Sunnyvale, CA",
-    "url": "https://www.metacareers.com/profile/job_details/3333103890230916/",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-10-28T18:05:10+00:00",
-    "date_discovered": "2026-10-28T18:11:21.424717+00:00"
-  },
-  {
-    "id": 18515018,
-    "company_display": "Analog Devices",
-    "title": "Project / Program Management (Eng) Intern",
-    "location": "USA, MA, Wilmington",
-    "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Project---Program-Management--Eng--Intern_R267572",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-10-28T20:45:58.467683+00:00",
-    "date_discovered": "2026-10-28T20:46:25.330195+00:00"
-  },
-  {
     "id": 18517356,
     "company_display": "Google",
     "title": "Associate Product Manager, University Graduate, 2027 Start",
@@ -108,17 +64,6 @@
     "country": "international",
     "updated_at": "2026-10-29T15:42:31+00:00",
     "date_discovered": "2026-10-29T16:05:37.925754+00:00"
-  },
-  {
-    "id": 18520802,
-    "company_display": "Bostondynamics",
-    "title": "Technical Program Manager Co-Op",
-    "location": "Waltham Office (POST)",
-    "url": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Technical-Program-Manager-Co-Op_R3331",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-10-29T00:00:00+00:00",
-    "date_discovered": "2026-10-29T19:21:01.411276+00:00"
   },
   {
     "id": 18521597,
