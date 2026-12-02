@@ -946,17 +946,6 @@
     "date_discovered": "2026-12-01T05:13:01.756921+00:00"
   },
   {
-    "id": 18696674,
-    "company_display": "Lockheed Martin",
-    "title": "Program Management Intern",
-    "location": "Fort Worth, TX",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478246714",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-01T05:16:48.700010+00:00"
-  },
-  {
     "id": 18697366,
     "company_display": "Plexus",
     "title": "Intern - Program management",
@@ -966,5 +955,148 @@
     "country": "international",
     "updated_at": null,
     "date_discovered": "2026-12-01T07:13:39.937903+00:00"
+  },
+  {
+    "id": 18698128,
+    "company_display": "Loft Orbital",
+    "title": "Satellite Program Management Intern: Ways of Working & Program Execution",
+    "location": "Toulouse, Occitanie",
+    "url": "https://jobs.lever.co/loftorbital/db34d1e1-bcdd-4f4e-8126-33b4869f01c7",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T12:00:15.343709+00:00"
+  },
+  {
+    "id": 18698698,
+    "company_display": "AKQA",
+    "title": "Product Manager Intern",
+    "location": "Paris",
+    "url": "https://www.akqa.com/jobs/8429205/?gh_jid=8429205",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-01T13:26:07+00:00",
+    "date_discovered": "2026-12-01T13:35:54.139344+00:00"
+  },
+  {
+    "id": 18698701,
+    "company_display": "BNY Mellon",
+    "title": "2027 BNY Summer Internship Program - Product Management - Dublin",
+    "location": "Dublin, Co. Dublin, Ireland",
+    "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/84559",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-01T00:00:00+00:00",
+    "date_discovered": "2026-12-01T13:40:52.604098+00:00"
+  },
+  {
+    "id": 18698702,
+    "company_display": "BNY Mellon",
+    "title": "2027 BNY Summer Internship Program - Product Management - Hong Kong",
+    "location": "Hong Kong, H",
+    "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/84560",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-01T00:00:00+00:00",
+    "date_discovered": "2026-12-01T13:40:52.841600+00:00"
+  },
+  {
+    "id": 18698891,
+    "company_display": "BNY Mellon",
+    "title": "2027 BNY Analyst Program - Product Management - Hong Kong",
+    "location": "Hong Kong, H",
+    "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/84562",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-01T00:00:00+00:00",
+    "date_discovered": "2026-12-01T14:11:10.035696+00:00"
+  },
+  {
+    "id": 18699105,
+    "company_display": "BNY Mellon",
+    "title": "2027 Analyst Program - Client Coverage & Product Management - Sydney, Australia",
+    "location": "Sydney, New South Wales, Australia",
+    "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/84567",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-01T00:00:00+00:00",
+    "date_discovered": "2026-12-01T14:41:17.523647+00:00"
+  },
+  {
+    "id": 18700018,
+    "company_display": "Trimble",
+    "title": "Product Management Intern",
+    "location": "US - CO, Westminster",
+    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---CO-Westminster/Product-Management-Intern_R58296",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-01T16:48:53.666907+00:00",
+    "date_discovered": "2026-12-01T16:48:54.400856+00:00"
+  },
+  {
+    "id": 18700488,
+    "company_display": "Rivian",
+    "title": "Technical Program Management Intern (Summer 2027)",
+    "location": "Palo Alto, California",
+    "url": "https://jobs.ashbyhq.com/rivianvw.tech/7dabfc30-b9b7-4227-a6f8-38f169f599aa",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-01T17:39:28.774000+00:00",
+    "date_discovered": "2026-12-01T18:06:27.985107+00:00"
+  },
+  {
+    "id": 18701107,
+    "company_display": "Trane-Technologies",
+    "title": "2027 BrainBox AI Intern",
+    "location": "Montreal, Quebec",
+    "url": "https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Montreal-Quebec/XMLNAME-2027-BrainBox-AI-Intern_JR-7608-1",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-01T19:43:35.211365+00:00",
+    "date_discovered": "2026-12-01T19:43:42.167172+00:00"
+  },
+  {
+    "id": 18701183,
+    "company_display": "Adobe",
+    "title": "2027 Intern - Product Manager, Adobe.com (AI Acquisition Growth)",
+    "location": "San Jose; San Francisco",
+    "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Product-Manager--Adobecom--AI-Acquisition-Growth-_R173408",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-01T19:48:34.166717+00:00",
+    "date_discovered": "2026-12-01T19:48:35.113393+00:00"
+  },
+  {
+    "id": 18701739,
+    "company_display": "Hootsuite",
+    "title": "Co-op/Intern, Product Management - Winter 2027",
+    "location": "London",
+    "url": "https://job-boards.greenhouse.io/hootsuite/jobs/8435156",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-01T21:13:39+00:00",
+    "date_discovered": "2026-12-01T21:35:35.660801+00:00"
+  },
+  {
+    "id": 18703839,
+    "company_display": "Insulet",
+    "title": "Intern, Product Management: June - August 2027 (Hybrid)",
+    "location": "US - Massachusetts",
+    "url": "https://insulet.wd5.myworkdayjobs.com/en-US/insuletcareers/job/US---Massachusetts/Intern--Product-Management--June---August-2027--Hybrid-_REQ-2026-18170",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-02T03:48:43.339951+00:00",
+    "date_discovered": "2026-12-02T03:48:44.614849+00:00"
+  },
+  {
+    "id": 18704435,
+    "company_display": "Workato",
+    "title": "Intern, Product Management",
+    "location": "Singapore",
+    "url": "https://www.workato.com/careers?gh_jid=8952408002#open-roles",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-02T07:34:36+00:00",
+    "date_discovered": "2026-12-02T08:00:31.980092+00:00"
   }
 ]
