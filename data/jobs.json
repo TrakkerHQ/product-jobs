@@ -1,60 +1,5 @@
 [
   {
-    "id": 18542409,
-    "company_display": "Celonis",
-    "title": "Intern Strategic Program Management",
-    "location": "Madrid, Spain",
-    "url": "https://job-boards.greenhouse.io/celonis/jobs/8156996003?gh_jid=8156996003",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-03T12:53:38+00:00",
-    "date_discovered": "2026-11-03T13:06:27.801150+00:00"
-  },
-  {
-    "id": 18542410,
-    "company_display": "Celonis",
-    "title": "Intern Strategic Program Management",
-    "location": "Munich, Germany",
-    "url": "https://job-boards.greenhouse.io/celonis/jobs/8156989003?gh_jid=8156989003",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-03T12:53:36+00:00",
-    "date_discovered": "2026-11-03T13:06:27.834267+00:00"
-  },
-  {
-    "id": 18543698,
-    "company_display": "Celestica",
-    "title": "Student Intern, Program Management",
-    "location": "Newmarket",
-    "url": "https://careers.celestica.com/job/Newmarket-Student-Intern%2C-Program-Management-ON/1453951233/",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-03T16:44:35.304402+00:00"
-  },
-  {
-    "id": 18545124,
-    "company_display": "Stepstone-Group",
-    "title": "2027 Private Debt Product Management Intern",
-    "location": "Zurich",
-    "url": "https://www.stepstonegroup.com/current-opportunities/?gh_jid=8350072",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-03T20:56:00+00:00",
-    "date_discovered": "2026-11-03T21:06:55.910743+00:00"
-  },
-  {
-    "id": 18546671,
-    "company_display": "TikTok",
-    "title": "Product Solutions and Operations - Project Intern (Global Monetization Product and Technology) - 2027 Start",
-    "location": "San Jose, California",
-    "url": "https://lifeattiktok.com/search/7657640284071954741",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-04T02:10:40.042270+00:00"
-  },
-  {
     "id": 18547558,
     "company_display": "Amazon",
     "title": "\u30102028&2029 Graduates\uff0fNon-Tech\u3011Program Manager Internship - Amazon Japan",
@@ -1164,5 +1109,16 @@
     "country": "us",
     "updated_at": "2026-12-03T21:09:40.553060+00:00",
     "date_discovered": "2026-12-03T21:11:55.203944+00:00"
+  },
+  {
+    "id": 18721526,
+    "company_display": "Rockwell Automation",
+    "title": "Intern, Product Management (Digital)",
+    "location": "Mequon, Wisconsin, USA",
+    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External-Rockwell-Automation-Early-Careers/job/Mequon-Wisconsin-United-States/Intern--Digital-Client_R26-7261",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-04T22:16:46.683928+00:00",
+    "date_discovered": "2026-12-04T22:17:18.179029+00:00"
   }
 ]
