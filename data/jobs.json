@@ -990,17 +990,6 @@
     "date_discovered": "2026-12-04T22:17:18.179029+00:00"
   },
   {
-    "id": 18728938,
-    "company_display": "Baker Tilly",
-    "title": "Baker Tilly One - TDIO Intern - Applied AI Platforms",
-    "location": "IND KA Bangalore - Cherry Hills",
-    "url": "https://bakertilly.wd5.myworkdayjobs.com/en-US/BTCareers/job/IND-KA-Bangalore---Cherry-Hills/Baker-Tilly-One---TDIO-Intern---Applied-AI-Platforms_JR109260",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-07T08:11:31.343017+00:00",
-    "date_discovered": "2026-12-07T08:11:34.567106+00:00"
-  },
-  {
     "id": 18730786,
     "company_display": "Genentech",
     "title": "Internship: International Product Manager Intern in Neurology (12 months in Rotkreuz)",
@@ -1010,17 +999,6 @@
     "country": "international",
     "updated_at": "2026-12-07T15:42:26.448834+00:00",
     "date_discovered": "2026-12-07T15:42:49.135580+00:00"
-  },
-  {
-    "id": 18731052,
-    "company_display": "BAE Systems",
-    "title": "Program Management Intern III (Summer 2027)",
-    "location": "Greenlawn, New York, USA",
-    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&partnerid=25771&siteid=5403&jobid=307824",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-12-07T16:04:05.331000+00:00",
-    "date_discovered": "2026-12-07T16:19:27.940022+00:00"
   },
   {
     "id": 18732598,
@@ -1043,5 +1021,27 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-12-07T21:11:25.756887+00:00"
+  },
+  {
+    "id": 18736940,
+    "company_display": "Infineon",
+    "title": "Internship - Digital Product Management & Agile Development (f/m/div)",
+    "location": "Munich",
+    "url": "https://jobs.infineon.com/careers/job/563808972489543",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-08T14:46:27.279023+00:00"
+  },
+  {
+    "id": 18739498,
+    "company_display": "Delta Air Lines",
+    "title": "Co-op, Operations Customer Center (OCC) Product Management (Summer 2027)",
+    "location": "USA, Georgia, Atlanta.",
+    "url": "https://delta.avature.net/en_US/careers/JobDetail/Co-op-Operations-Customer-Center-OCC-Product-Management-Summer-2027/35327?jobId=35327",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-08T22:09:41.090625+00:00"
   }
 ]
