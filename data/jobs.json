@@ -1,27 +1,5 @@
 [
   {
-    "id": 18571891,
-    "company_display": "Moodys",
-    "title": "Cyber Product Management & Product Marketing Summer Intern",
-    "location": "London, England",
-    "url": "https://careers.moodys.com/en/job/london/cyber-product-management-and-product-marketing-summer-intern/49841/103053469968",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-09T02:38:22.078253+00:00"
-  },
-  {
-    "id": 18572892,
-    "company_display": "ICEYE",
-    "title": "ICEYE Intern Lab: Product Management",
-    "location": "Espoo",
-    "url": "https://jobs.ashbyhq.com/iceye/de5a67b2-af22-41a1-b615-32213e65160c",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-09T08:37:02.713000+00:00",
-    "date_discovered": "2026-11-09T09:01:26.904015+00:00"
-  },
-  {
     "id": 18574883,
     "company_display": "Constellation-Brands",
     "title": "Intern, IT - Marketing Technology Product Management",
@@ -726,17 +704,6 @@
     "date_discovered": "2026-12-01T05:13:01.752998+00:00"
   },
   {
-    "id": 18696602,
-    "company_display": "Applied Materials",
-    "title": "Product Management II New College Grad- Master's (Santa Clara, CA)",
-    "location": "Santa Clara, CA",
-    "url": "https://careers.appliedmaterials.com/careers/job/790318838118",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-01T05:13:01.756921+00:00"
-  },
-  {
     "id": 18697366,
     "company_display": "Plexus",
     "title": "Intern - Program management",
@@ -847,17 +814,6 @@
     "date_discovered": "2026-12-01T19:43:42.167172+00:00"
   },
   {
-    "id": 18701739,
-    "company_display": "Hootsuite",
-    "title": "Co-op/Intern, Product Management - Winter 2027",
-    "location": "London",
-    "url": "https://job-boards.greenhouse.io/hootsuite/jobs/8435156",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-01T21:13:39+00:00",
-    "date_discovered": "2026-12-01T21:35:35.660801+00:00"
-  },
-  {
     "id": 18703839,
     "company_display": "Insulet",
     "title": "Intern, Product Management: June - August 2027 (Hybrid)",
@@ -867,17 +823,6 @@
     "country": "us",
     "updated_at": "2026-12-02T03:48:43.339951+00:00",
     "date_discovered": "2026-12-02T03:48:44.614849+00:00"
-  },
-  {
-    "id": 18704435,
-    "company_display": "Workato",
-    "title": "Intern, Product Management",
-    "location": "Singapore",
-    "url": "https://www.workato.com/careers?gh_jid=8952408002#open-roles",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-02T07:34:36+00:00",
-    "date_discovered": "2026-12-02T08:00:31.980092+00:00"
   },
   {
     "id": 18707068,
@@ -1001,6 +946,17 @@
     "date_discovered": "2026-12-07T15:42:49.135580+00:00"
   },
   {
+    "id": 18731052,
+    "company_display": "BAE Systems",
+    "title": "Program Management Intern III (Summer 2027)",
+    "location": "Greenlawn, New York, USA",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&partnerid=25771&siteid=5403&jobid=307824",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-07T16:04:05.331000+00:00",
+    "date_discovered": "2026-12-07T16:19:27.940022+00:00"
+  },
+  {
     "id": 18732598,
     "company_display": "Celestica",
     "title": "Student Intern, Engineering Project Management",
@@ -1010,17 +966,6 @@
     "country": "international",
     "updated_at": null,
     "date_discovered": "2026-12-07T20:43:03.077717+00:00"
-  },
-  {
-    "id": 18732731,
-    "company_display": "Iridium",
-    "title": "Product Management (Sales & Marketing) Internship \u2013 Summer 2027",
-    "location": "US-VA-McLean",
-    "url": "https://careers-iridium.icims.com/jobs/5358/product-management-%28sales-%26-marketing%29-internship-%e2%80%93-summer-2027%e2%80%af/job",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-07T21:11:25.756887+00:00"
   },
   {
     "id": 18736940,
@@ -1043,5 +988,49 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-12-08T22:09:41.090625+00:00"
+  },
+  {
+    "id": 18745617,
+    "company_display": "Amgen",
+    "title": "Undergrad Intern - Biosimilar GMAT Program Management (Summer 2027)",
+    "location": "Washington D.C., DC",
+    "url": "https://careers.amgen.com/en/job/washington-d-c/undergrad-intern-biosimilar-gmat-program-management-summer-2027/87/104388892480",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-09T21:10:51.539559+00:00"
+  },
+  {
+    "id": 18745849,
+    "company_display": "Iridium",
+    "title": "Product Management (Sales & Marketing) Internship \u2013 Summer 2027",
+    "location": "US-VA-McLean",
+    "url": "https://careers-iridium.icims.com/jobs/5357/product-management-%28sales-%26-marketing%29-internship-%e2%80%93-summer-2027%e2%80%af/job",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-09T21:42:19.483778+00:00"
+  },
+  {
+    "id": 18745852,
+    "company_display": "Raytheon",
+    "title": "Advanced Integrated Surface Sensors - Product Management Intern (Summer 2027)",
+    "location": "US-MA-TEWKSBURY-TB2 ~ 50 Apple Hill Dr ~ SUDBURY BLDG, Tewksbury Tb2 200 Sudbury",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Integrated-Surface-Sensors---Product-Management-Intern--Summer-2027-_01893751",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-09T21:37:47.062812+00:00",
+    "date_discovered": "2026-12-09T21:43:22.217848+00:00"
+  },
+  {
+    "id": 18748540,
+    "company_display": "Workato",
+    "title": "Intern, Product Management",
+    "location": "Singapore",
+    "url": "https://www.workato.com/careers?gh_jid=8971856002#open-roles",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-10T08:31:35+00:00",
+    "date_discovered": "2026-12-10T09:00:38.842153+00:00"
   }
 ]
