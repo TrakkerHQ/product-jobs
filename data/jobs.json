@@ -1,16 +1,5 @@
 [
   {
-    "id": 18574883,
-    "company_display": "Constellation-Brands",
-    "title": "Intern, IT - Marketing Technology Product Management",
-    "location": "Rochester, New York; Chicago, Illinois",
-    "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--IT---Marketing-Technology-Product-Management_R-41678",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-09T16:22:16.700951+00:00",
-    "date_discovered": "2026-11-09T16:22:17.207729+00:00"
-  },
-  {
     "id": 18581043,
     "company_display": "Microsoft",
     "title": "Business Program Management INTERN",
@@ -968,17 +957,6 @@
     "date_discovered": "2026-12-07T20:43:03.077717+00:00"
   },
   {
-    "id": 18736940,
-    "company_display": "Infineon",
-    "title": "Internship - Digital Product Management & Agile Development (f/m/div)",
-    "location": "Munich",
-    "url": "https://jobs.infineon.com/careers/job/563808972489543",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-12-08T14:46:27.279023+00:00"
-  },
-  {
     "id": 18739498,
     "company_display": "Delta Air Lines",
     "title": "Co-op, Operations Customer Center (OCC) Product Management (Summer 2027)",
@@ -1032,5 +1010,49 @@
     "country": "international",
     "updated_at": "2026-12-10T08:31:35+00:00",
     "date_discovered": "2026-12-10T09:00:38.842153+00:00"
+  },
+  {
+    "id": 18749065,
+    "company_display": "Lockheed Martin",
+    "title": "Project Engineer Asc - Early Career",
+    "location": "Littleton, CO",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478060972",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-10T11:15:17.804801+00:00"
+  },
+  {
+    "id": 18750644,
+    "company_display": "Danaher",
+    "title": "Product Management Intern",
+    "location": "Logan, Utah, USA",
+    "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Logan-Utah-United-States/Product-Management-Intern_R1322584/apply",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-10T00:00:00+00:00",
+    "date_discovered": "2026-12-10T16:45:33.809381+00:00"
+  },
+  {
+    "id": 18750711,
+    "company_display": "Zebra",
+    "title": "2027 Summer Internship (US) - Product Management, Advanced Data Capture",
+    "location": "Holtsville, New York",
+    "url": "https://zebra.wd501.myworkdayjobs.com/en-US/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-10T16:49:06.597097+00:00",
+    "date_discovered": "2026-12-10T16:49:07.048153+00:00"
+  },
+  {
+    "id": 18753903,
+    "company_display": "Adobe",
+    "title": "2027 Intern - Design Program Manager",
+    "location": "San Jose; San Francisco",
+    "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Design-Program-Manager_R173614",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-11T02:18:35.893174+00:00",
+    "date_discovered": "2026-12-11T02:18:36.484355+00:00"
   }
 ]
