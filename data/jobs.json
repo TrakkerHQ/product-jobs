@@ -1,82 +1,5 @@
 [
   {
-    "id": 18581043,
-    "company_display": "Microsoft",
-    "title": "Business Program Management INTERN",
-    "location": "Germany, Multiple Locations",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557041294",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-10T15:46:42.254630+00:00"
-  },
-  {
-    "id": 18581983,
-    "company_display": "Salesforce",
-    "title": "AI Labs Rotational Fellowship, Emerging Talent",
-    "location": "California - San Francisco; Washington - Seattle; New York - New York",
-    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-11-10T18:41:04.459552+00:00",
-    "date_discovered": "2026-11-10T18:41:19.178112+00:00"
-  },
-  {
-    "id": 18582458,
-    "company_display": "Rubrik",
-    "title": "Product Management Intern (RCV), Summer 2027",
-    "location": "Palo Alto, CA",
-    "url": "https://www.rubrik.com/company/careers/departments/job.8350601?gh_jid=8350601",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-10T19:48:39+00:00",
-    "date_discovered": "2026-11-10T20:05:32.722604+00:00"
-  },
-  {
-    "id": 18583171,
-    "company_display": "PACCAR",
-    "title": "2027 Summer Internship: Program Management",
-    "location": "Denton",
-    "url": "https://jobs.paccar.com/job/Denton-2027-Summer-Internship-Program-Management-TX-76205-7864/1456235433/",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-10T22:12:37.285996+00:00"
-  },
-  {
-    "id": 18583790,
-    "company_display": "Constellation-Brands",
-    "title": "Intern, Digital Manufacturing Technology",
-    "location": "San Antonio, Texas; Rochester, New York",
-    "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/San-Antonio-Texas/Intern--Digital-Manufacturing-Technology_R-41681",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-10T23:50:07.634036+00:00",
-    "date_discovered": "2026-11-10T23:50:08.040035+00:00"
-  },
-  {
-    "id": 18586079,
-    "company_display": "Celestica",
-    "title": "Internship - Program Management 1",
-    "location": "Valencia",
-    "url": "https://careers.celestica.com/job/Valencia-Internship-Program-Management-1-V/1456361033/",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-11T10:08:49.584194+00:00"
-  },
-  {
-    "id": 18586236,
-    "company_display": "NVIDIA",
-    "title": "Technical Program Manager, Deep Learning Enterprise Server Software (RDSS Intern)",
-    "location": "Taiwan, Taipei",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Technical-Program-Manager--Deep-Learning-Enterprise-Server-Software--RDSS-Intern-_JR2029595",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-11T11:04:21.682601+00:00",
-    "date_discovered": "2026-11-11T11:06:41.471954+00:00"
-  },
-  {
     "id": 18589270,
     "company_display": "Rubrik",
     "title": "Product Management Intern (MSP), Summer 2027",
@@ -814,17 +737,6 @@
     "date_discovered": "2026-12-02T03:48:44.614849+00:00"
   },
   {
-    "id": 18707068,
-    "company_display": "Microsoft",
-    "title": "Business Program Management INTERN",
-    "location": "Netherlands, Noord-Holland, Schiphol",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557111282",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-12-02T17:48:09.053603+00:00"
-  },
-  {
     "id": 18707270,
     "company_display": "Bostondynamics",
     "title": "Technical Program Manager Intern",
@@ -1054,5 +966,71 @@
     "country": "us",
     "updated_at": "2026-12-11T02:18:35.893174+00:00",
     "date_discovered": "2026-12-11T02:18:36.484355+00:00"
+  },
+  {
+    "id": 18758221,
+    "company_display": "NVIDIA",
+    "title": "AI Operations Technical Program Management Intern - Summer 2027",
+    "location": "USA, CA, Santa Clara",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Operations-Technical-Program-Management-Intern---Summer-2027_JR2031058",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-11T19:09:26.789757+00:00",
+    "date_discovered": "2026-12-11T19:12:00.729035+00:00"
+  },
+  {
+    "id": 18758222,
+    "company_display": "NVIDIA",
+    "title": "Technical Program Management Intern, Tools Automation and Agentic Workflows - Summer 2027",
+    "location": "USA, CA, Santa Clara",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Program-Management-Intern--Tools-Automation-and-Agentic-Workflows---Summer-2027_JR2031055",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-11T19:09:31.477064+00:00",
+    "date_discovered": "2026-12-11T19:12:00.761850+00:00"
+  },
+  {
+    "id": 18759178,
+    "company_display": "Disney",
+    "title": "Product Management Intern, Summer 2027",
+    "location": "Orlando, Florida, USA",
+    "url": "https://join.disneycareers.com/global/en/job/10167120",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-11T21:35:45+00:00",
+    "date_discovered": "2026-12-11T21:48:04.614273+00:00"
+  },
+  {
+    "id": 18759356,
+    "company_display": "Disney",
+    "title": "Technical Product Management Intern, Summer 2027",
+    "location": "Orlando, Florida, USA",
+    "url": "https://join.disneycareers.com/global/en/job/10165778",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-11T22:00:41+00:00",
+    "date_discovered": "2026-12-11T22:18:12.447920+00:00"
+  },
+  {
+    "id": 18759706,
+    "company_display": "TikTok",
+    "title": "AI Product Manager Intern (TikTok-Product-OpenPlatform) - 2027 Start",
+    "location": "San Jose, California",
+    "url": "https://lifeattiktok.com/search/7717548092419442949",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-11T23:37:43.385234+00:00"
+  },
+  {
+    "id": 18760028,
+    "company_display": "Pinterest",
+    "title": "Product Manager Intern 2027 (USA)",
+    "location": "San Francisco, CA, USA",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443069",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-12T00:33:00+00:00",
+    "date_discovered": "2026-12-12T00:35:25.827386+00:00"
   }
 ]
