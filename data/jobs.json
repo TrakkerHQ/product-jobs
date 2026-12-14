@@ -1,38 +1,5 @@
 [
   {
-    "id": 18594259,
-    "company_display": "Micron",
-    "title": "Intern - AI Product Management",
-    "location": "Fab 10A, Singapore",
-    "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Fab-10A-Singapore/Intern---AI-Product-Management_JR112782",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-12T16:07:22.094396+00:00",
-    "date_discovered": "2026-11-12T16:11:58.748554+00:00"
-  },
-  {
-    "id": 18595073,
-    "company_display": "Entegris",
-    "title": "Product Management Intern",
-    "location": "Rockrimmon, Colorado Springs, CO",
-    "url": "https://entegris.wd1.myworkdayjobs.com/en-US/EntegrisCareers/job/Rockrimmon-Colorado-Springs-CO/Product-Management-Intern_REQ-15838",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-12T18:18:47.195821+00:00",
-    "date_discovered": "2026-11-12T18:18:47.664626+00:00"
-  },
-  {
-    "id": 18597326,
-    "company_display": "Micron",
-    "title": "Intern \u2013 Engineering Program Management",
-    "location": "Fab 10A, Singapore",
-    "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Fab-10A-Singapore/Intern---Engineering-Program-Management_JR116075",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-13T01:07:07.996845+00:00",
-    "date_discovered": "2026-11-13T01:10:34.201085+00:00"
-  },
-  {
     "id": 18599886,
     "company_display": "Medtronic",
     "title": "SFDC Program Management and Deployment Associate (Temporary)",
@@ -75,17 +42,6 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-11-13T21:13:35.325855+00:00"
-  },
-  {
-    "id": 18602909,
-    "company_display": "Trane-Technologies",
-    "title": "Product Management Engineering Co-op",
-    "location": "Grand Rapids, Michigan, USA",
-    "url": "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Grand-Rapids-Michigan/Product-Management-Engineering-Co-op_JR-10435/apply",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-13T00:00:00+00:00",
-    "date_discovered": "2026-11-13T21:20:09.803943+00:00"
   },
   {
     "id": 18611105,
@@ -1021,5 +977,16 @@
     "country": "us",
     "updated_at": "2026-12-12T00:33:00+00:00",
     "date_discovered": "2026-12-12T00:35:25.827386+00:00"
+  },
+  {
+    "id": 18766382,
+    "company_display": "Factset",
+    "title": "Associate Product Manager - APIs / MCP",
+    "location": "Hyderabad, IND",
+    "url": "https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/job/Hyderabad-IND/Associate-Product-Manager---APIs---MCP_R33547",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-14T06:14:20.926368+00:00",
+    "date_discovered": "2026-12-14T06:14:21.303023+00:00"
   }
 ]
