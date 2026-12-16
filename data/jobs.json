@@ -988,5 +988,49 @@
     "country": "international",
     "updated_at": "2026-12-15T13:12:02.192970+00:00",
     "date_discovered": "2026-12-15T13:13:38.710006+00:00"
+  },
+  {
+    "id": 18775012,
+    "company_display": "Samsung",
+    "title": "Product Management Intern",
+    "location": "6625 Excellence Way, Plano, TX, USA",
+    "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-15T16:17:02.747407+00:00",
+    "date_discovered": "2026-12-15T16:17:19.672919+00:00"
+  },
+  {
+    "id": 18775074,
+    "company_display": "Anduril",
+    "title": "2027 Program Manager Intern",
+    "location": "Honolulu, Hawaii, USA",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5286702007?gh_jid=5286702007",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-15T16:10:15+00:00",
+    "date_discovered": "2026-12-15T16:37:46.235890+00:00"
+  },
+  {
+    "id": 18776530,
+    "company_display": "Oscar Health",
+    "title": "Technical Product Manager Intern",
+    "location": "New York, USA",
+    "url": "https://oscarhealth.com/careers/jobs?gh_jid=8484122",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-15T20:50:46+00:00",
+    "date_discovered": "2026-12-15T21:06:01.655349+00:00"
+  },
+  {
+    "id": 18778106,
+    "company_display": "NVIDIA",
+    "title": "Industrial Automation and Simulation Intern, Omniverse Product Management - Summer 2027",
+    "location": "USA, CA, Santa Clara",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-16T02:09:20.218658+00:00",
+    "date_discovered": "2026-12-16T02:11:21.366154+00:00"
   }
 ]
