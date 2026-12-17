@@ -737,17 +737,6 @@
     "date_discovered": "2026-12-07T15:42:49.135580+00:00"
   },
   {
-    "id": 18731052,
-    "company_display": "BAE Systems",
-    "title": "Program Management Intern III (Summer 2027)",
-    "location": "Greenlawn, New York, USA",
-    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&partnerid=25771&siteid=5403&jobid=307824",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-12-07T16:04:05.331000+00:00",
-    "date_discovered": "2026-12-07T16:19:27.940022+00:00"
-  },
-  {
     "id": 18732598,
     "company_display": "Celestica",
     "title": "Student Intern, Engineering Project Management",
@@ -1032,5 +1021,38 @@
     "country": "us",
     "updated_at": "2026-12-16T02:09:20.218658+00:00",
     "date_discovered": "2026-12-16T02:11:21.366154+00:00"
+  },
+  {
+    "id": 18782068,
+    "company_display": "Anduril",
+    "title": "2027 New Grad Product Manager",
+    "location": "Costa Mesa, California, United States; Washington, District of Columbia, USA",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5277788007?gh_jid=5277788007",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": "2026-12-16T18:55:19+00:00",
+    "date_discovered": "2026-12-16T19:07:30.847671+00:00"
+  },
+  {
+    "id": 18782694,
+    "company_display": "Hpe",
+    "title": "AIOps Product Manager Graduate",
+    "location": "Sunnyvale, California, USA",
+    "url": "https://hpe.wd5.myworkdayjobs.com/en-US/ACJobSite/job/Sunnyvale-California-United-States-of-America/AIOps-Product-Manager-Graduate_1214043-2",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": "2026-12-16T21:12:04.738319+00:00",
+    "date_discovered": "2026-12-16T21:12:55.513595+00:00"
+  },
+  {
+    "id": 18783051,
+    "company_display": "Jabil",
+    "title": "IT Business Engagement Intern",
+    "location": "St. Petersburg/Tampa, FL",
+    "url": "https://jabil.wd5.myworkdayjobs.com/en-US/Jabil_Careers/job/St-PetersburgTampa-FL/IT-Business-Engagement-Intern_J2473438",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-16T22:14:25.259857+00:00",
+    "date_discovered": "2026-12-16T22:14:34.820338+00:00"
   }
 ]
