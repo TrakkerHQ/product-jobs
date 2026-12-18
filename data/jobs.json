@@ -1,38 +1,5 @@
 [
   {
-    "id": 18611105,
-    "company_display": "ByteDance",
-    "title": "Product Management - Project Intern (Global Payment) - 2027 Start",
-    "location": "Singapore",
-    "url": "https://joinbytedance.com/search/7707210472493140229",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-16T10:08:40.562341+00:00"
-  },
-  {
-    "id": 18613037,
-    "company_display": "Workato",
-    "title": "Intern, Product Management",
-    "location": "Singapore",
-    "url": "https://www.workato.com/careers?gh_jid=8938828002#open-roles",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-16T17:39:53+00:00",
-    "date_discovered": "2026-11-16T18:06:17.314734+00:00"
-  },
-  {
-    "id": 18614905,
-    "company_display": "Anduril",
-    "title": "2027 Mission Operations Engineer Intern",
-    "location": "Honolulu, Hawaii, United States; Washington, District of Columbia, USA",
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5297134007?gh_jid=5297134007",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-16T23:37:28+00:00",
-    "date_discovered": "2026-11-17T00:08:17.299591+00:00"
-  },
-  {
     "id": 18616161,
     "company_display": "Workday",
     "title": "Intern, UI/UX Product Manager",
@@ -737,6 +704,17 @@
     "date_discovered": "2026-12-07T15:42:49.135580+00:00"
   },
   {
+    "id": 18731052,
+    "company_display": "BAE Systems",
+    "title": "Program Management Intern III (Summer 2027)",
+    "location": "Greenlawn, New York, USA",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&partnerid=25771&siteid=5403&jobid=307824",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-07T16:04:05.331000+00:00",
+    "date_discovered": "2026-12-07T16:19:27.940022+00:00"
+  },
+  {
     "id": 18732598,
     "company_display": "Celestica",
     "title": "Student Intern, Engineering Project Management",
@@ -1054,5 +1032,27 @@
     "country": "us",
     "updated_at": "2026-12-16T22:14:25.259857+00:00",
     "date_discovered": "2026-12-16T22:14:34.820338+00:00"
+  },
+  {
+    "id": 18786853,
+    "company_display": "Amazon",
+    "title": "Technical Program Manager Intern 2027",
+    "location": "Seattle, Washington, USA",
+    "url": "https://www.amazon.jobs/en/jobs/10589099/technical-program-manager-intern-2027",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-17T15:49:19.175156+00:00"
+  },
+  {
+    "id": 18787892,
+    "company_display": "Trimble",
+    "title": "Product Management Intern",
+    "location": "US - CO, Westminster",
+    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---CO-Westminster/Product-Management-Intern_R58192-1",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-17T18:48:06.929625+00:00",
+    "date_discovered": "2026-12-17T18:48:07.112787+00:00"
   }
 ]
