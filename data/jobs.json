@@ -1,49 +1,5 @@
 [
   {
-    "id": 18616161,
-    "company_display": "Workday",
-    "title": "Intern, UI/UX Product Manager",
-    "location": "Costa Rica",
-    "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/Costa-Rica/Intern--UI-UX-Product-Manager_JR-0111665",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-17T03:01:16.938924+00:00",
-    "date_discovered": "2026-11-17T03:04:56.021753+00:00"
-  },
-  {
-    "id": 18616433,
-    "company_display": "Samsung",
-    "title": "Technical Product Management Intern ( D2C Shopping Experiences (Mobile & Consumer Electronics)",
-    "location": "645 Clyde Avenue, Mountain View, CA, USA",
-    "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Technical-Product-Management-Intern---D2C-Shopping-Experiences--Mobile---Consumer-Electronics-_R122020",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-17T03:58:55.471748+00:00",
-    "date_discovered": "2026-11-17T03:58:57.218726+00:00"
-  },
-  {
-    "id": 18618076,
-    "company_display": "Hp",
-    "title": "Software & AI Product Management Intern",
-    "location": "Sant Cugat del Valles, Barcelona, Spain",
-    "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Software---AI-Product-Management-Intern_UNI4781-1",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-17T13:17:11.230780+00:00",
-    "date_discovered": "2026-11-17T13:17:14.710163+00:00"
-  },
-  {
-    "id": 18620775,
-    "company_display": "Amgen",
-    "title": "Undergrad Intern \u2013 R&D EOS | Global Program Management (Summer 2027)",
-    "location": "Washington D.C., DC",
-    "url": "https://careers.amgen.com/en/job/washington-d-c/undergrad-intern-r-and-d-eos-global-program-management-summer-2027/87/103438871152",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-17T21:38:40.960764+00:00"
-  },
-  {
     "id": 18622317,
     "company_display": "Zf",
     "title": "Internship Product Management Digitalization (m/w/d)",
@@ -1054,5 +1010,71 @@
     "country": "us",
     "updated_at": "2026-12-17T18:48:06.929625+00:00",
     "date_discovered": "2026-12-17T18:48:07.112787+00:00"
+  },
+  {
+    "id": 18791682,
+    "company_display": "NVIDIA",
+    "title": "Technical Program Management Intern, Nemotron - Summer 2027",
+    "location": "USA, CA, Santa Clara",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Program-Management-Intern--Nemotron---Summer-2027_JR2031578",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-18T13:09:43.956440+00:00",
+    "date_discovered": "2026-12-18T13:10:59.284142+00:00"
+  },
+  {
+    "id": 18793120,
+    "company_display": "Universal Music Group",
+    "title": "Universal Music Group 2027 Summer Internship Program: Global Technology (Graduate Student Program)",
+    "location": "New York",
+    "url": "https://umusic.wd5.myworkdayjobs.com/en-US/UMGUS/job/New-York-New-York/Universal-Music-Group-2027-Summer-Internship-Program--Global-Technology--Graduate-Student-Program-_UMG-28535",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-18T17:19:20.036630+00:00",
+    "date_discovered": "2026-12-18T17:19:20.481232+00:00"
+  },
+  {
+    "id": 18793613,
+    "company_display": "Millerknoll",
+    "title": "Tailored Studio Program Management Intern (Engineering)",
+    "location": "MI - Holland",
+    "url": "https://millerknoll.wd1.myworkdayjobs.com/en-US/MillerKnoll/job/MI---Holland/Tailored-Studio-Program-Management-Intern--Engineering-_JR110248-1",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-18T18:48:16.930621+00:00",
+    "date_discovered": "2026-12-18T18:48:18.307280+00:00"
+  },
+  {
+    "id": 18793642,
+    "company_display": "IBM",
+    "title": "Digital Product and Delivery Consultant Intern (May 2027 - 4 Months)",
+    "location": "Toronto, CA",
+    "url": "https://careers.ibm.com/careers/JobDetail?jobId=149361",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-18T19:11:22.500522+00:00"
+  },
+  {
+    "id": 18794510,
+    "company_display": "Salesforce",
+    "title": "Summer 2027 Intern - Product & Program Management",
+    "location": "California - San Francisco; New York - New York",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-18T21:41:34.371376+00:00",
+    "date_discovered": "2026-12-18T21:43:24.218204+00:00"
+  },
+  {
+    "id": 18794534,
+    "company_display": "Santander",
+    "title": "2027 Digital Product Management & Transformation Summer Intern",
+    "location": "New York; Miami",
+    "url": "https://santander.wd3.myworkdayjobs.com/en-US/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-18T21:44:35.489479+00:00",
+    "date_discovered": "2026-12-18T21:44:45.254127+00:00"
   }
 ]
