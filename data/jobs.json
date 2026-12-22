@@ -1,93 +1,5 @@
 [
   {
-    "id": 18635244,
-    "company_display": "Hpe",
-    "title": "Program Management Intern",
-    "location": "Roseville, California, United States of America; Spring, Texas, USA",
-    "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Roseville-California-United-States-of-America/Program-Management-Intern_1213503",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-20T01:37:15.190124+00:00",
-    "date_discovered": "2026-11-20T01:43:19.285844+00:00"
-  },
-  {
-    "id": 18638124,
-    "company_display": "ServiceNow",
-    "title": "Outbound Product Manager Intern",
-    "location": "Dublin, Ireland",
-    "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162748649-outbound-product-manager-intern",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-20T14:29:37.719000+00:00",
-    "date_discovered": "2026-11-20T14:36:26.361967+00:00"
-  },
-  {
-    "id": 18638720,
-    "company_display": "Samsung",
-    "title": "Product Management Tools and Automation Intern",
-    "location": "6555 Excellence Way, Plano, TX, USA",
-    "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Product-Management-Tools-and-Automation-Intern_R122022",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-20T15:46:50.132041+00:00",
-    "date_discovered": "2026-11-20T15:46:53.349381+00:00"
-  },
-  {
-    "id": 18640093,
-    "company_display": "Method-Design",
-    "title": "Residency Internship Program - Product Management",
-    "location": "Mexico",
-    "url": "https://job-boards.greenhouse.io/method/jobs/8207619003",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-20T19:24:19+00:00",
-    "date_discovered": "2026-11-20T19:36:49.510387+00:00"
-  },
-  {
-    "id": 18640094,
-    "company_display": "Method-Design",
-    "title": "Residency Internship Program - Product Management",
-    "location": "London",
-    "url": "https://job-boards.greenhouse.io/method/jobs/8207611003",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-20T19:24:33+00:00",
-    "date_discovered": "2026-11-20T19:36:49.517591+00:00"
-  },
-  {
-    "id": 18640095,
-    "company_display": "Method-Design",
-    "title": "Residency Internship Program - Product Management",
-    "location": "Charlotte, New York, Santa Clara, Remote - US, Canada",
-    "url": "https://job-boards.greenhouse.io/method/jobs/8207585003",
-    "skill_level": "intern",
-    "country": "remote",
-    "updated_at": "2026-11-20T19:24:46+00:00",
-    "date_discovered": "2026-11-20T19:36:49.523845+00:00"
-  },
-  {
-    "id": 18640096,
-    "company_display": "Method-Design",
-    "title": "Residency Internship Program - Program Management",
-    "location": "Mexico",
-    "url": "https://job-boards.greenhouse.io/method/jobs/8207687003",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-20T19:24:59+00:00",
-    "date_discovered": "2026-11-20T19:36:49.529912+00:00"
-  },
-  {
-    "id": 18640097,
-    "company_display": "Method-Design",
-    "title": "Residency Internship Program - Program Management",
-    "location": "Charlotte, New York, Santa Clara, Remote - US, Canada",
-    "url": "https://job-boards.greenhouse.io/method/jobs/8207684003",
-    "skill_level": "intern",
-    "country": "remote",
-    "updated_at": "2026-11-20T19:25:11+00:00",
-    "date_discovered": "2026-11-20T19:36:49.534946+00:00"
-  },
-  {
     "id": 18647183,
     "company_display": "Grab",
     "title": "Intern [GIP] - Product Management & Product Design",
@@ -649,6 +561,17 @@
     "date_discovered": "2026-12-10T11:15:17.804801+00:00"
   },
   {
+    "id": 18750644,
+    "company_display": "Danaher",
+    "title": "Product Management Intern",
+    "location": "Logan, Utah, USA",
+    "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Logan-Utah-United-States/Product-Management-Intern_R1322584/apply",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-10T00:00:00+00:00",
+    "date_discovered": "2026-12-10T16:45:33.809381+00:00"
+  },
+  {
     "id": 18753903,
     "company_display": "Adobe",
     "title": "2027 Intern - Design Program Manager",
@@ -869,17 +792,6 @@
     "date_discovered": "2026-12-17T15:49:19.175156+00:00"
   },
   {
-    "id": 18787892,
-    "company_display": "Trimble",
-    "title": "Product Management Intern",
-    "location": "US - CO, Westminster",
-    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---CO-Westminster/Product-Management-Intern_R58192-1",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-12-17T18:48:06.929625+00:00",
-    "date_discovered": "2026-12-17T18:48:07.112787+00:00"
-  },
-  {
     "id": 18791682,
     "company_display": "NVIDIA",
     "title": "Technical Program Management Intern, Nemotron - Summer 2027",
@@ -944,5 +856,60 @@
     "country": "us",
     "updated_at": "2026-12-18T21:44:35.489479+00:00",
     "date_discovered": "2026-12-18T21:44:45.254127+00:00"
+  },
+  {
+    "id": 18800802,
+    "company_display": "ByteDance",
+    "title": "Consumer Financing Product Management - Graduate (Global Payment) - 2027 Start",
+    "location": "Singapore",
+    "url": "https://joinbytedance.com/search/7721589401499339061",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-21T04:07:50.323372+00:00"
+  },
+  {
+    "id": 18801730,
+    "company_display": "Microsoft",
+    "title": "Business Program Management Apprentice",
+    "location": "India, Haryana, Gurgaon",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557139128",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-21T10:18:02.302975+00:00"
+  },
+  {
+    "id": 18803054,
+    "company_display": "T-Mobile",
+    "title": "Summer 2027 Product Manager, AI Consumer Services Internship",
+    "location": "Bellevue, Washington",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-21T16:12:42.244284+00:00",
+    "date_discovered": "2026-12-21T16:13:17.826825+00:00"
+  },
+  {
+    "id": 18803187,
+    "company_display": "Santander",
+    "title": "2027 Digital Product Management Summer Intern",
+    "location": "Boston",
+    "url": "https://santander.wd3.myworkdayjobs.com/en-US/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-21T16:43:58.199773+00:00",
+    "date_discovered": "2026-12-21T16:44:00.844786+00:00"
+  },
+  {
+    "id": 18804213,
+    "company_display": "TikTok",
+    "title": "Public Figure Program Manager Project Intern (TikTok - Operations - Emerging Verticals) - 2027 Start",
+    "location": "Los Angeles, California",
+    "url": "https://lifeattiktok.com/search/7720335628453775669",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-21T20:07:38.267110+00:00"
   }
 ]
