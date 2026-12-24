@@ -1,16 +1,5 @@
 [
   {
-    "id": 18647183,
-    "company_display": "Grab",
-    "title": "Intern [GIP] - Product Management & Product Design",
-    "location": "Jakarta, Indonesia",
-    "url": "https://jobs.smartrecruiters.com/Grab/744000163097869-intern-gip-product-management-product-design",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-22T17:17:41.940000+00:00",
-    "date_discovered": "2026-11-22T17:36:27.026394+00:00"
-  },
-  {
     "id": 18649729,
     "company_display": "Amazon",
     "title": "Program Manager Intern",
@@ -933,5 +922,115 @@
     "country": "international",
     "updated_at": "2026-12-22T16:16:02.471053+00:00",
     "date_discovered": "2026-12-22T16:16:04.009127+00:00"
+  },
+  {
+    "id": 18811564,
+    "company_display": "Tesla",
+    "title": "Commercial Charging Product Management Intern - Energy Engineering",
+    "location": "Palo Alto, CA",
+    "url": "https://www.tesla.com/careers/search/job/283156",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-09-11T22:27:52+00:00",
+    "date_discovered": "2026-12-23T02:21:21.706792+00:00"
+  },
+  {
+    "id": 18811565,
+    "company_display": "Tesla",
+    "title": "Product Manager Intern - Residential Energy Engineering",
+    "location": "Palo Alto, CA",
+    "url": "https://www.tesla.com/careers/search/job/283841",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-09-18T06:11:57+00:00",
+    "date_discovered": "2026-12-23T02:21:21.722604+00:00"
+  },
+  {
+    "id": 18811574,
+    "company_display": "Tesla",
+    "title": "Internship - Product Management - Megapack Services - Winter/Spring 2027",
+    "location": "Fremont, CA",
+    "url": "https://www.tesla.com/careers/search/job/287443",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-10-22T01:46:59+00:00",
+    "date_discovered": "2026-12-23T02:21:21.868265+00:00"
+  },
+  {
+    "id": 18811575,
+    "company_display": "Tesla",
+    "title": "Product Management Intern - Product Management - Megapack Services 3",
+    "location": "Palo Alto, CA",
+    "url": "https://www.tesla.com/careers/search/job/288805",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-11-04T02:46:48+00:00",
+    "date_discovered": "2026-12-23T02:21:21.872697+00:00"
+  },
+  {
+    "id": 18814260,
+    "company_display": "TikTok",
+    "title": "Operational Deployment Program Manager Graduate (Account Interaction & Search Safety) - 2027 Start",
+    "location": "Dublin",
+    "url": "https://lifeattiktok.com/search/7721816558498515205",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-23T15:08:59.715499+00:00"
+  },
+  {
+    "id": 18815211,
+    "company_display": "TE Connectivity",
+    "title": "Product Management Intern",
+    "location": "MIDDLETOWN",
+    "url": "https://careers.te.com/job/MIDDLETOWN-Product-Management-Intern-PA-17057-3172/1461044900/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-23T18:14:16.146210+00:00"
+  },
+  {
+    "id": 18815321,
+    "company_display": "Neurocrine",
+    "title": "Commercial Program Management Intern",
+    "location": "US CA San Diego One Paseo",
+    "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Commercial-Program-Management-Intern_R7590",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-23T18:20:00.187762+00:00",
+    "date_discovered": "2026-12-23T18:20:02.737758+00:00"
+  },
+  {
+    "id": 18815327,
+    "company_display": "Neurocrine",
+    "title": "Program Management Intern",
+    "location": "US CA San Diego",
+    "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Program-Management-Intern_R7605",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-23T18:20:00.189662+00:00",
+    "date_discovered": "2026-12-23T18:20:02.788076+00:00"
+  },
+  {
+    "id": 18816297,
+    "company_display": "Adobe",
+    "title": "2027 Intern - GTM AI Product Management Intern",
+    "location": "San Jose",
+    "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-23T21:18:57.600946+00:00",
+    "date_discovered": "2026-12-23T21:18:59.251850+00:00"
+  },
+  {
+    "id": 18817138,
+    "company_display": "Amazon",
+    "title": "Program Manager Intern",
+    "location": "Mexico City, MEX",
+    "url": "https://www.amazon.jobs/en/jobs/10637114/program-manager-intern",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-24T00:20:10.222934+00:00"
   }
 ]
