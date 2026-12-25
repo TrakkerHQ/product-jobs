@@ -1,93 +1,5 @@
 [
   {
-    "id": 18649729,
-    "company_display": "Amazon",
-    "title": "Program Manager Intern",
-    "location": "Dublin, IRL",
-    "url": "https://www.amazon.jobs/en/jobs/10611202/program-manager-intern",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-23T11:13:52.973543+00:00"
-  },
-  {
-    "id": 18649774,
-    "company_display": "TikTok",
-    "title": "Program Management Project Intern (GBS) - 2027 Start",
-    "location": "Paris",
-    "url": "https://lifeattiktok.com/search/7711326657354991877",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-23T12:05:29.728410+00:00"
-  },
-  {
-    "id": 18653485,
-    "company_display": "JLL",
-    "title": "Program Management Office - Vehicle Washing Program Summer 2027 Internship - Remote",
-    "location": "Charlotte, NC",
-    "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Charlotte-NC/Program-Management-Office---Vehicle-Washing-Program-Summer-2027-Internship---Remote_REQ546152-1",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-23T21:39:55.529135+00:00",
-    "date_discovered": "2026-11-23T21:41:46.966422+00:00"
-  },
-  {
-    "id": 18653518,
-    "company_display": "M&T Bank",
-    "title": "2027 Management Development Program - Commercial Product Management (Buffalo, NY)",
-    "location": "Buffalo, NY",
-    "url": "https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Buffalo-NY/XMLNAME-2027-Management-Development-Program---Commercial-Product-Management--Buffalo--NY-_R90323",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-11-23T21:45:08.920290+00:00",
-    "date_discovered": "2026-11-23T21:45:12.983524+00:00"
-  },
-  {
-    "id": 18654162,
-    "company_display": "Illumio",
-    "title": "Technical Program Manager Intern",
-    "location": "Sunnyvale, California - HQ",
-    "url": "https://jobs.ashbyhq.com/illumio/c7efc869-b5da-48ca-a6ce-defc15525a34",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-23T23:31:26.565000+00:00",
-    "date_discovered": "2026-11-23T23:36:45.480755+00:00"
-  },
-  {
-    "id": 18654163,
-    "company_display": "Illumio",
-    "title": "Product Management Intern, Solution Economics",
-    "location": "Sunnyvale, California - HQ",
-    "url": "https://jobs.ashbyhq.com/illumio/96759634-4161-4931-9cf3-5933035be101",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-23T23:34:03.772000+00:00",
-    "date_discovered": "2026-11-23T23:36:45.565203+00:00"
-  },
-  {
-    "id": 18654332,
-    "company_display": "Illumio",
-    "title": "Technical Product Management Intern",
-    "location": "Sunnyvale, California - HQ",
-    "url": "https://jobs.ashbyhq.com/illumio/37c87203-d74b-40f9-8ce6-30559f1594af",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-23T23:45:27.163000+00:00",
-    "date_discovered": "2026-11-24T00:07:30.030658+00:00"
-  },
-  {
-    "id": 18654333,
-    "company_display": "Illumio",
-    "title": "Product Manager Intern",
-    "location": "Sunnyvale, California - HQ",
-    "url": "https://jobs.ashbyhq.com/illumio/1dbbc51c-ede6-4067-98df-9e4d9d06f6d3",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-23T23:50:04.259000+00:00",
-    "date_discovered": "2026-11-24T00:07:30.052216+00:00"
-  },
-  {
     "id": 18657335,
     "company_display": "Voya Financial",
     "title": "IM Entry Level Analyst Program - Product Management Analyst",
@@ -858,17 +770,6 @@
     "date_discovered": "2026-12-21T04:07:50.323372+00:00"
   },
   {
-    "id": 18801730,
-    "company_display": "Microsoft",
-    "title": "Business Program Management Apprentice",
-    "location": "India, Haryana, Gurgaon",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557139128",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-12-21T10:18:02.302975+00:00"
-  },
-  {
     "id": 18803054,
     "company_display": "T-Mobile",
     "title": "Summer 2027 Product Manager, AI Consumer Services Internship",
@@ -1032,5 +933,27 @@
     "country": "international",
     "updated_at": null,
     "date_discovered": "2026-12-24T00:20:10.222934+00:00"
+  },
+  {
+    "id": 18818406,
+    "company_display": "Rubrik",
+    "title": "Product Management Intern",
+    "location": "Bangalore",
+    "url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-24T05:45:12+00:00",
+    "date_discovered": "2026-12-24T06:00:55.189400+00:00"
+  },
+  {
+    "id": 18818725,
+    "company_display": "TikTok",
+    "title": "Operational Deployment Program Manager Graduate (Account, Interaction, Search Safety) - 2027 Start",
+    "location": "Singapore",
+    "url": "https://lifeattiktok.com/search/7722414112244795653",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-24T08:03:40.247656+00:00"
   }
 ]
