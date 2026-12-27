@@ -1,27 +1,5 @@
 [
   {
-    "id": 18668946,
-    "company_display": "Microsoft",
-    "title": "Product Management Student Worker",
-    "location": "Serbia, Belgrade",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557070415",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-26T00:46:06.329694+00:00"
-  },
-  {
-    "id": 18670437,
-    "company_display": "DocuSign",
-    "title": "Product Manager Intern",
-    "location": "San Francisco, California; Seattle, Washington",
-    "url": "https://careers.docusign.com/jobs/32541?lang=en-us",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-25T19:04:00+00:00",
-    "date_discovered": "2026-11-26T06:10:19.976759+00:00"
-  },
-  {
     "id": 18671855,
     "company_display": "Hpe",
     "title": "Technical Project Management Intern - Unstructured Storage",
