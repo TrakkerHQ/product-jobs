@@ -660,17 +660,6 @@
     "date_discovered": "2026-12-18T21:43:24.218204+00:00"
   },
   {
-    "id": 18794534,
-    "company_display": "Santander",
-    "title": "2027 Digital Product Management & Transformation Summer Intern",
-    "location": "New York; Miami",
-    "url": "https://santander.wd3.myworkdayjobs.com/en-US/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-12-18T21:44:35.489479+00:00",
-    "date_discovered": "2026-12-18T21:44:45.254127+00:00"
-  },
-  {
     "id": 18800802,
     "company_display": "ByteDance",
     "title": "Consumer Financing Product Management - Graduate (Global Payment) - 2027 Start",
@@ -680,17 +669,6 @@
     "country": "international",
     "updated_at": null,
     "date_discovered": "2026-12-21T04:07:50.323372+00:00"
-  },
-  {
-    "id": 18803054,
-    "company_display": "T-Mobile",
-    "title": "Summer 2027 Product Manager, AI Consumer Services Internship",
-    "location": "Bellevue, Washington",
-    "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-12-21T16:12:42.244284+00:00",
-    "date_discovered": "2026-12-21T16:13:17.826825+00:00"
   },
   {
     "id": 18803187,
@@ -900,5 +878,60 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-12-28T21:07:32.135545+00:00"
+  },
+  {
+    "id": 18839839,
+    "company_display": "JPMorgan",
+    "title": "Asset Management Operations - Program Manager - Associate",
+    "location": "Kwun Tong, Kowloon, Hong Kong",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812205",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-29T00:00:00+00:00",
+    "date_discovered": "2026-12-29T06:08:46.701998+00:00"
+  },
+  {
+    "id": 18840138,
+    "company_display": "Ingram Micro",
+    "title": "Assistant Product Manager",
+    "location": "Mumbai, India",
+    "url": "https://ingrammicro.wd5.myworkdayjobs.com/en-US/IngramMicro/job/Mumbai-India/Assistant-Product-Manager_R-118633",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-29T08:11:24.618951+00:00",
+    "date_discovered": "2026-12-29T08:11:25.162192+00:00"
+  },
+  {
+    "id": 18840139,
+    "company_display": "Ingram Micro",
+    "title": "Assistant Product Manager",
+    "location": "New Delhi, South Delhi, India",
+    "url": "https://ingrammicro.wd5.myworkdayjobs.com/en-US/IngramMicro/job/New-Delhi-South-Delhi-India/Assistant-Product-Manager_R-114307",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-29T08:11:24.619652+00:00",
+    "date_discovered": "2026-12-29T08:11:25.170080+00:00"
+  },
+  {
+    "id": 18842314,
+    "company_display": "Walmart",
+    "title": "(CAN) Distribution Centre Team Associate - Asset Protection (Thursday 10:00 am - 6:30 pm Saturday - Sunday 9:00 pm - 5:30 am)",
+    "location": "(CAN) BC SURREY 06072 DISTRIBUTION",
+    "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/CAN-BC-SURREY-06072-DISTRIBUTION/XMLNAME--CAN--Distribution-Centre-Team-Associate---Asset-Protection--Thursday-10-00-am---6-30-pm-Saturday---Sunday-9-00-pm---5-30-am-_R-2748674",
+    "skill_level": "entry",
+    "country": null,
+    "updated_at": "2026-12-29T18:40:57.580876+00:00",
+    "date_discovered": "2026-12-29T18:41:37.544776+00:00"
+  },
+  {
+    "id": 18843001,
+    "company_display": "Salesforce",
+    "title": "Summer 2027 Intern - Product Management, Enterprise Security",
+    "location": "California - San Francisco; Washington - Seattle; Washington - Bellevue",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085-2",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-29T21:13:16.557333+00:00",
+    "date_discovered": "2026-12-29T21:13:36.612041+00:00"
   }
 ]
