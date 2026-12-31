@@ -1,16 +1,5 @@
 [
   {
-    "id": 18691422,
-    "company_display": "Honeywell",
-    "title": "Intern Bachelors - Engineering Program Management",
-    "location": "Amsterdam, Noord-Holland, Netherlands",
-    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160332",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-30T00:00:00+00:00",
-    "date_discovered": "2026-11-30T14:40:35.563368+00:00"
-  },
-  {
     "id": 18691803,
     "company_display": "Amazon",
     "title": "Technical Program Manager Intern 2027",
@@ -933,5 +922,115 @@
     "country": "us",
     "updated_at": "2026-12-29T21:13:16.557333+00:00",
     "date_discovered": "2026-12-29T21:13:36.612041+00:00"
+  },
+  {
+    "id": 18844609,
+    "company_display": "Iheartmedia",
+    "title": "Digital Product Management Intern",
+    "location": "New York, NY (55th St)",
+    "url": "https://iheartmedia.wd5.myworkdayjobs.com/en-US/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-30T03:12:42.511057+00:00",
+    "date_discovered": "2026-12-30T03:13:01.469495+00:00"
+  },
+  {
+    "id": 18844685,
+    "company_display": "Livenationentertainment",
+    "title": "Product Management - Festiverse, College Associate",
+    "location": "New York, NY, USA",
+    "url": "https://livenation.wd503.myworkdayjobs.com/en-US/LNExternalSite/job/New-York-NY-USA/Product-Management---Festiverse--College-Associate_JR-94753",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": "2026-12-08T03:13:27.218381+00:00",
+    "date_discovered": "2026-12-30T03:14:38.813611+00:00"
+  },
+  {
+    "id": 18844867,
+    "company_display": "ServiceNow",
+    "title": "Intern - Outbound Product Manager - Product Mgmt Mgr - Outbound",
+    "location": "Amsterdam, Netherlands",
+    "url": "https://careers.servicenow.com/jobs/jbr0006373/intern-outbound-product-manager-product-mgmt-mgr-outbound/",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-25T00:00:00+00:00",
+    "date_discovered": "2026-12-30T03:22:10.338957+00:00"
+  },
+  {
+    "id": 18844868,
+    "company_display": "ServiceNow",
+    "title": "Intern - Outbound Product Manager",
+    "location": "Dublin, Ireland",
+    "url": "https://careers.servicenow.com/jobs/jbr0002677/intern-outbound-product-manager/",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-23T00:00:00+00:00",
+    "date_discovered": "2026-12-30T03:22:10.364424+00:00"
+  },
+  {
+    "id": 18844872,
+    "company_display": "ServiceNow",
+    "title": "Intern - Associate Inbound Product Manager",
+    "location": "Santa Clara, California, USA",
+    "url": "https://careers.servicenow.com/jobs/jbr0003635/intern-associate-inbound-product-manager/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-15T00:00:00+00:00",
+    "date_discovered": "2026-12-30T03:22:10.527394+00:00"
+  },
+  {
+    "id": 18844873,
+    "company_display": "ServiceNow",
+    "title": "Assoc. Designer Program Management Intern - Summer 2027",
+    "location": "Santa Clara, California, USA",
+    "url": "https://careers.servicenow.com/jobs/jbr0002804/assoc-designer-program-management-intern-summer-2027/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-14T00:00:00+00:00",
+    "date_discovered": "2026-12-30T03:22:10.548634+00:00"
+  },
+  {
+    "id": 18844882,
+    "company_display": "ServiceNow",
+    "title": "Outbound Product Manager Intern",
+    "location": "Dublin, Ireland",
+    "url": "https://careers.servicenow.com/jobs/jbr0003216/outbound-product-manager-intern/",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-11-25T00:00:00+00:00",
+    "date_discovered": "2026-12-30T03:22:10.876620+00:00"
+  },
+  {
+    "id": 18845039,
+    "company_display": "Caterpillarinc",
+    "title": "Product Management - 12 Month Placement Scheme",
+    "location": "Peterborough, Cambridgeshire, United Kingdom",
+    "url": "https://careers.caterpillar.com/en/jobs/r0000388673/product-management-12-month-placement-scheme/",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-16T08:00:00+00:00",
+    "date_discovered": "2026-12-30T03:22:38.049818+00:00"
+  },
+  {
+    "id": 18845354,
+    "company_display": "Muon Space",
+    "title": "Product Management Intern-Information Systems (Summer 2027)",
+    "location": "San Jose, CA",
+    "url": "https://job-boards.greenhouse.io/muonspace/jobs/5341005007",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-30T17:42:04+00:00",
+    "date_discovered": "2026-12-30T18:06:00.832420+00:00"
+  },
+  {
+    "id": 18845505,
+    "company_display": "TE Connectivity",
+    "title": "Product Manager Intern",
+    "location": "MIDDLETOWN",
+    "url": "https://careers.te.com/job/MIDDLETOWN-Product-Manager-Intern-PA-_/1461925800/",
+    "skill_level": "intern",
+    "country": null,
+    "updated_at": null,
+    "date_discovered": "2026-12-30T19:42:41.761813+00:00"
   }
 ]
